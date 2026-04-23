@@ -1,0 +1,138 @@
+Device: cpu
+
+========== TEST: ucddb002 ==========
+Applying SMOTE...
+Epoch 1/10 Loss: 509.1438
+Epoch 2/10 Loss: 456.4694
+Epoch 3/10 Loss: 451.9844
+Epoch 4/10 Loss: 452.4556
+Epoch 5/10 Loss: 435.8093
+Epoch 6/10 Loss: 418.6412
+Epoch 7/10 Loss: 418.2386
+Epoch 8/10 Loss: 405.6893
+Epoch 9/10 Loss: 400.9553
+Epoch 10/10 Loss: 395.3164
+
+Confusion Matrix:
+ [[ 161 1212]
+ [  17  106]]
+              precision    recall  f1-score   support
+
+         0.0       0.90      0.12      0.21      1373
+         1.0       0.08      0.86      0.15       123
+
+    accuracy                           0.18      1496
+   macro avg       0.49      0.49      0.18      1496
+weighted avg       0.84      0.18      0.20      1496
+
+
+========== TEST: ucddb003 ==========
+Applying SMOTE...
+Epoch 1/10 Loss: 513.1633
+Epoch 2/10 Loss: 483.1435
+Epoch 3/10 Loss: 475.9187
+Epoch 4/10 Loss: 468.8139
+Epoch 5/10 Loss: 454.4695
+Epoch 6/10 Loss: 435.0233
+Epoch 7/10 Loss: 430.7799
+Epoch 8/10 Loss: 417.5225
+Epoch 9/10 Loss: 408.5990
+Epoch 10/10 Loss: 399.5429
+
+Confusion Matrix:
+ [[578 943]
+ [ 59 184]]
+              precision    recall  f1-score   support
+
+         0.0       0.91      0.38      0.54      1521
+         1.0       0.16      0.76      0.27       243
+
+    accuracy                           0.43      1764
+   macro avg       0.54      0.57      0.40      1764
+weighted avg       0.80      0.43      0.50      1764
+
+
+========== TEST: ucddb005 ==========
+Applying SMOTE...
+Epoch 1/10 Loss: 492.7039
+Epoch 2/10 Loss: 452.9615
+Epoch 3/10 Loss: 438.8797
+Epoch 4/10 Loss: 429.5033
+Epoch 5/10 Loss: 421.1681
+Epoch 6/10 Loss: 415.3584
+Epoch 7/10 Loss: 412.6812
+Epoch 8/10 Loss: 401.4484
+Epoch 9/10 Loss: 390.5017
+Epoch 10/10 Loss: 381.6927
+
+Confusion Matrix:
+ [[ 345 1259]
+ [   5   43]]
+              precision    recall  f1-score   support
+
+         0.0       0.99      0.22      0.35      1604
+         1.0       0.03      0.90      0.06        48
+
+    accuracy                           0.23      1652
+   macro avg       0.51      0.56      0.21      1652
+weighted avg       0.96      0.23      0.34      1652
+
+
+========== TEST: ucddb006 ==========
+Applying SMOTE...
+Epoch 1/10 Loss: 499.9874
+Epoch 2/10 Loss: 482.5839
+Epoch 3/10 Loss: 470.1142
+Epoch 4/10 Loss: 458.2207
+Epoch 5/10 Loss: 447.4797
+Epoch 6/10 Loss: 429.7220
+Epoch 7/10 Loss: 422.2763
+Epoch 8/10 Loss: 411.7610
+Epoch 9/10 Loss: 401.1608
+Epoch 10/10 Loss: 388.7450
+
+Confusion Matrix:
+ [[ 450 1124]
+ [  14   28]]
+              precision    recall  f1-score   support
+
+         0.0       0.97      0.29      0.44      1574
+         1.0       0.02      0.67      0.05        42
+
+    accuracy                           0.30      1616
+   macro avg       0.50      0.48      0.24      1616
+weighted avg       0.95      0.30      0.43      1616
+
+
+========== TEST: ucddb007 ==========
+Applying SMOTE...
+Epoch 1/10 Loss: 507.7133
+Epoch 2/10 Loss: 454.0834
+Epoch 3/10 Loss: 433.4704
+Epoch 4/10 Loss: 420.6218
+Epoch 5/10 Loss: 415.1339
+Epoch 6/10 Loss: 398.6689
+Epoch 7/10 Loss: 403.7430
+Epoch 8/10 Loss: 394.0746
+Epoch 9/10 Loss: 385.2573
+Epoch 10/10 Loss: 385.4868
+
+Confusion Matrix:
+ [[ 539 1013]
+ [  22   51]]
+              precision    recall  f1-score   support
+
+         0.0       0.96      0.35      0.51      1552
+         1.0       0.05      0.70      0.09        73
+
+    accuracy                           0.36      1625
+   macro avg       0.50      0.52      0.30      1625
+weighted avg       0.92      0.36      0.49      1625
+
+
+========== FINAL RESULTS ==========
+accuracy: 0.3008 ± 0.0899
+precision: 0.0698 ± 0.0505
+recall: 0.7760 ± 0.0895
+sensitivity: 0.7760 ± 0.0895
+specificity: 0.2691 ± 0.0945

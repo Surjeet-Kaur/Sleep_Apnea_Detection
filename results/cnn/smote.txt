@@ -1,0 +1,195 @@
+Device used:  cpu
+
+Participants: ['ucddb002', 'ucddb003', 'ucddb005', 'ucddb006', 'ucddb007']
+
+========== TEST: ucddb002 ==========
+Applying SMOTE...
+Epoch 1/10, Loss: 214.3223
+Epoch 2/10, Loss: 168.8640
+Epoch 3/10, Loss: 125.2078
+Epoch 4/10, Loss: 90.0171
+Epoch 5/10, Loss: 60.2195
+Epoch 6/10, Loss: 42.7682
+Epoch 7/10, Loss: 31.5770
+Epoch 8/10, Loss: 19.9986
+Epoch 9/10, Loss: 15.9114
+Epoch 10/10, Loss: 13.2641
+
+===== Fold Results =====
+Accuracy: 0.7727272727272727
+Precision: 0.04979253112033195
+Recall: 0.0975609756097561
+Sensitivity: 0.0975609756097561
+Specificity: 0.833211944646759
+
+Confusion Matrix:
+
+               Predicted Normal  Predicted Apnea
+Actual Normal              1144              229
+Actual Apnea                111               12
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.91      0.83      0.87      1373
+         1.0       0.05      0.10      0.07       123
+
+    accuracy                           0.77      1496
+   macro avg       0.48      0.47      0.47      1496
+weighted avg       0.84      0.77      0.80      1496
+
+
+========== TEST: ucddb003 ==========
+Applying SMOTE...
+Epoch 1/10, Loss: 223.1716
+Epoch 2/10, Loss: 166.6560
+Epoch 3/10, Loss: 108.8262
+Epoch 4/10, Loss: 64.2919
+Epoch 5/10, Loss: 41.9290
+Epoch 6/10, Loss: 27.8815
+Epoch 7/10, Loss: 17.0880
+Epoch 8/10, Loss: 14.3862
+Epoch 9/10, Loss: 7.2474
+Epoch 10/10, Loss: 11.2544
+
+===== Fold Results =====
+Accuracy: 0.8236961451247166
+Precision: 0.12222222222222222
+Recall: 0.04526748971193416
+Sensitivity: 0.04526748971193416
+Specificity: 0.948060486522025
+
+Confusion Matrix:
+
+               Predicted Normal  Predicted Apnea
+Actual Normal              1442               79
+Actual Apnea                232               11
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.86      0.95      0.90      1521
+         1.0       0.12      0.05      0.07       243
+
+    accuracy                           0.82      1764
+   macro avg       0.49      0.50      0.48      1764
+weighted avg       0.76      0.82      0.79      1764
+
+
+========== TEST: ucddb005 ==========
+Applying SMOTE...
+Epoch 1/10, Loss: 214.3860
+Epoch 2/10, Loss: 176.3358
+Epoch 3/10, Loss: 131.7920
+Epoch 4/10, Loss: 97.0489
+Epoch 5/10, Loss: 67.6923
+Epoch 6/10, Loss: 46.4690
+Epoch 7/10, Loss: 33.1452
+Epoch 8/10, Loss: 21.9774
+Epoch 9/10, Loss: 17.9877
+Epoch 10/10, Loss: 17.1176
+
+===== Fold Results =====
+Accuracy: 0.9146489104116223
+Precision: 0.020618556701030927
+Recall: 0.041666666666666664
+Sensitivity: 0.041666666666666664
+Specificity: 0.9407730673316709
+
+Confusion Matrix:
+
+               Predicted Normal  Predicted Apnea
+Actual Normal              1509               95
+Actual Apnea                 46                2
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.97      0.94      0.96      1604
+         1.0       0.02      0.04      0.03        48
+
+    accuracy                           0.91      1652
+   macro avg       0.50      0.49      0.49      1652
+weighted avg       0.94      0.91      0.93      1652
+
+
+========== TEST: ucddb006 ==========
+Applying SMOTE...
+Epoch 1/10, Loss: 227.9089
+Epoch 2/10, Loss: 199.8842
+Epoch 3/10, Loss: 176.1478
+Epoch 4/10, Loss: 150.6778
+Epoch 5/10, Loss: 122.0599
+Epoch 6/10, Loss: 94.1781
+Epoch 7/10, Loss: 70.5354
+Epoch 8/10, Loss: 51.3888
+Epoch 9/10, Loss: 39.1986
+Epoch 10/10, Loss: 28.2310
+
+===== Fold Results =====
+Accuracy: 0.9399752475247525
+Precision: 0.017543859649122806
+Recall: 0.023809523809523808
+Sensitivity: 0.023809523809523808
+Specificity: 0.9644218551461246
+
+Confusion Matrix:
+
+               Predicted Normal  Predicted Apnea
+Actual Normal              1518               56
+Actual Apnea                 41                1
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.97      0.96      0.97      1574
+         1.0       0.02      0.02      0.02        42
+
+    accuracy                           0.94      1616
+   macro avg       0.50      0.49      0.49      1616
+weighted avg       0.95      0.94      0.94      1616
+
+
+========== TEST: ucddb007 ==========
+Applying SMOTE...
+Epoch 1/10, Loss: 222.7167
+Epoch 2/10, Loss: 183.5142
+Epoch 3/10, Loss: 147.1266
+Epoch 4/10, Loss: 111.8863
+Epoch 5/10, Loss: 83.1005
+Epoch 6/10, Loss: 61.4469
+Epoch 7/10, Loss: 43.4995
+Epoch 8/10, Loss: 33.2944
+Epoch 9/10, Loss: 24.3447
+Epoch 10/10, Loss: 19.2252
+
+===== Fold Results =====
+Accuracy: 0.8855384615384615
+Precision: 0.017094017094017096
+Recall: 0.0273972602739726
+Sensitivity: 0.0273972602739726
+Specificity: 0.9259020618556701
+
+Confusion Matrix:
+
+               Predicted Normal  Predicted Apnea
+Actual Normal              1437              115
+Actual Apnea                 71                2
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.95      0.93      0.94      1552
+         1.0       0.02      0.03      0.02        73
+
+    accuracy                           0.89      1625
+   macro avg       0.49      0.48      0.48      1625
+weighted avg       0.91      0.89      0.90      1625
+
+
+========== FINAL RESULTS ==========
+Accuracy: 0.8673 ± 0.0612
+Precision: 0.0455 ± 0.0403
+Recall: 0.0471 ± 0.0265
+Sensitivity: 0.0471 ± 0.0265
+Specificity: 0.9225 ± 0.0463

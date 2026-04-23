@@ -1,0 +1,13 @@
+model: cnn_lstm
+data_dir: created_dataset
+
+use_class_weights: true
+class_weights: [1.0, 10.0]
+
+use_smote: false
+
+threshold: 0.5
+
+epochs: 10
+batch_size: 32
+learning_rate: 0.001
